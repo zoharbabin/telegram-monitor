@@ -1,0 +1,28 @@
+{
+  "channels": {
+    "Test Category A": [
+      {"username": "testchannel1", "description": "Test Channel 1"},
+      {"username": "testchannel2", "description": "Test Channel 2"}
+    ],
+    "Test Category B": [
+      {"username": "testchannel3", "description": "Test Channel 3"}
+    ]
+  },
+  "topics": [
+    "Topic Alpha: testing and verification",
+    "Topic Beta: integration and deployment"
+  ],
+  "stances": ["neutral", "positive", "negative"],
+  "tones": ["factual", "urgent", "analytical"],
+  "stance_color_rules": [
+    {"keywords": ["test", "verify"], "color": "green"},
+    {"keywords": ["fail", "error"], "color": "red"}
+  ],
+  "analysis_prompt_intro": "You are a test analyst monitoring {n_messages} messages from {n_sources} channels.",
+  "analysis_system_prompt": "You are a test analyst. Respond concisely.",
+  "caption_system_prompt": "You are a test translator.",
+  "caption_language_line": "Most are in English",
+  "app_title": "Test Monitor",
+  "summary_batch_size": 5,
+  "summary_interval_seconds": 60
+}

@@ -1,0 +1,432 @@
+{
+  "channels": {
+    "Israeli Official & Military": [
+      {
+        "username": "idfonline",
+        "description": "IDF Official Spokesman"
+      },
+      {
+        "username": "israelipm",
+        "description": "Israeli Prime Minister's Office"
+      },
+      {
+        "username": "kann_news",
+        "description": "Kan News - Israeli Public Broadcasting"
+      },
+      {
+        "username": "israelidefenseforces",
+        "description": "IDF International Outreach"
+      },
+      {
+        "username": "igdfrockets",
+        "description": "IDF Home Front Command Alerts"
+      }
+    ],
+    "Israeli Mainstream Media": [
+      {
+        "username": "ynetalerts",
+        "description": "Ynet Breaking News"
+      },
+      {
+        "username": "i24news_en",
+        "description": "i24 News English"
+      },
+      {
+        "username": "jpostcom",
+        "description": "Jerusalem Post"
+      },
+      {
+        "username": "haaretzcom",
+        "description": "Haaretz English"
+      },
+      {
+        "username": "timesofisrael",
+        "description": "Times of Israel"
+      },
+      {
+        "username": "ch13news",
+        "description": "Channel 13 News"
+      },
+      {
+        "username": "ch12news",
+        "description": "Channel 12 News"
+      },
+      {
+        "username": "maarivonline",
+        "description": "Maariv Daily"
+      }
+    ],
+    "Israeli Opposition & Alternative Media": [
+      {
+        "username": "haokets",
+        "description": "HaOkets - Alternative News"
+      },
+      {
+        "username": "mekomit",
+        "description": "Local Call - Progressive Israeli Media"
+      },
+      {
+        "username": "btselem",
+        "description": "B'Tselem Human Rights"
+      },
+      {
+        "username": "peacenowisrael",
+        "description": "Peace Now Movement"
+      },
+      {
+        "username": "breakingthesilence",
+        "description": "Breaking the Silence - IDF Veterans"
+      }
+    ],
+    "Palestinian Media & Sources": [
+      {
+        "username": "palinfoen",
+        "description": "Palestinian Information Center"
+      },
+      {
+        "username": "QudsNen",
+        "description": "Al-Quds News Network"
+      },
+      {
+        "username": "ShehabAgency",
+        "description": "Shehab News Agency"
+      },
+      {
+        "username": "PalestineToday",
+        "description": "Palestine Today"
+      },
+      {
+        "username": "wafapal",
+        "description": "WAFA Palestinian News Agency"
+      },
+      {
+        "username": "Alaqsa_Voice",
+        "description": "Al-Aqsa Voice Radio"
+      },
+      {
+        "username": "sarayaps",
+        "description": "Al-Qassam Brigades Military Media"
+      },
+      {
+        "username": "GazaHealthMinistry",
+        "description": "Gaza Ministry of Health"
+      }
+    ],
+    "Lebanese & Hezbollah Sources": [
+      {
+        "username": "aljadeeden",
+        "description": "Al Jadeed TV Lebanon"
+      },
+      {
+        "username": "almanarnewsen",
+        "description": "Al-Manar News - Hezbollah Affiliated"
+      },
+      {
+        "username": "almanartv",
+        "description": "Al-Manar TV"
+      },
+      {
+        "username": "syrianewsEN",
+        "description": "Lebanese News Sources"
+      },
+      {
+        "username": "MOINLebanon",
+        "description": "Lebanon Ministry of Information"
+      }
+    ],
+    "Regional State Media": [
+      {
+        "username": "AlArabiya_Eng",
+        "description": "Al Arabiya English - Saudi"
+      },
+      {
+        "username": "AJENews",
+        "description": "Al Jazeera English"
+      },
+      {
+        "username": "AJABreaking",
+        "description": "Al Jazeera Arabic Breaking"
+      },
+      {
+        "username": "Iran_Focus",
+        "description": "Iranian State Media English"
+      },
+      {
+        "username": "PressTV",
+        "description": "Press TV Iran English"
+      },
+      {
+        "username": "Tasnimnews_EN",
+        "description": "Tasnim News Agency Iran"
+      },
+      {
+        "username": "SANA_English",
+        "description": "SANA Syrian Arab News Agency"
+      },
+      {
+        "username": "EgyNewsEN",
+        "description": "Egyptian State News"
+      },
+      {
+        "username": "AlMamlaka_TV",
+        "description": "Al Mamlaka TV Jordan"
+      }
+    ],
+    "OSINT & Conflict Analysis": [
+      {
+        "username": "intelskynet",
+        "description": "Intel Sky - OSINT Network"
+      },
+      {
+        "username": "sentdefender",
+        "description": "OSINTdefender - Military Tracking"
+      },
+      {
+        "username": "IsraelRadar_com",
+        "description": "Israel Radar - Real-time Alerts"
+      },
+      {
+        "username": "MiddleEastInt",
+        "description": "Middle East Intelligence"
+      },
+      {
+        "username": "Conflicts",
+        "description": "Conflict News - OSINT Aggregator"
+      },
+      {
+        "username": "Archer83Able",
+        "description": "Archer - Geolocation Specialist"
+      },
+      {
+        "username": "AuroraIntel",
+        "description": "Aurora Intel - OSINT Analysis"
+      },
+      {
+        "username": "ZOKAGEO",
+        "description": "Military OSINT Geolocation"
+      },
+      {
+        "username": "Militarylandnet",
+        "description": "Military Conflict Tracking"
+      },
+      {
+        "username": "UAWeapons",
+        "description": "Weapons & Tech Analysis"
+      },
+      {
+        "username": "GeoConfirmed",
+        "description": "Geolocated Conflict Footage"
+      }
+    ],
+    "International News Aggregators": [
+      {
+        "username": "reutersworld",
+        "description": "Reuters World News"
+      },
+      {
+        "username": "BBCWorld",
+        "description": "BBC Breaking News"
+      },
+      {
+        "username": "AP",
+        "description": "Associated Press"
+      },
+      {
+        "username": "AFP",
+        "description": "Agence France-Presse"
+      },
+      {
+        "username": "AJEnglish",
+        "description": "Al Jazeera English Main Channel"
+      },
+      {
+        "username": "RT_com",
+        "description": "RT International"
+      },
+      {
+        "username": "CNN",
+        "description": "CNN Breaking News"
+      },
+      {
+        "username": "trtworld",
+        "description": "TRT World Turkey"
+      }
+    ],
+    "Citizen Journalism & Ground Reports": [
+      {
+        "username": "GazaMartyrs",
+        "description": "Gaza Ground Reports"
+      },
+      {
+        "username": "EyeonPalestine",
+        "description": "Citizen Journalism Palestine"
+      },
+      {
+        "username": "QudsNetwork",
+        "description": "Jerusalem Network - Field Reports"
+      },
+      {
+        "username": "westbankvoice",
+        "description": "West Bank Field Updates"
+      },
+      {
+        "username": "Gaza_Now",
+        "description": "Gaza Citizen Reports"
+      },
+      {
+        "username": "alqudstoday",
+        "description": "Al-Quds Today Ground Reports"
+      },
+      {
+        "username": "beiruttoday",
+        "description": "Beirut Citizen Updates"
+      }
+    ],
+    "Humanitarian & Human Rights": [
+      {
+        "username": "UNRWA",
+        "description": "UN Relief & Works Agency"
+      },
+      {
+        "username": "ochaopt",
+        "description": "UN OCHA Palestine"
+      },
+      {
+        "username": "amnesty",
+        "description": "Amnesty International"
+      },
+      {
+        "username": "hrw",
+        "description": "Human Rights Watch"
+      },
+      {
+        "username": "ICRCen",
+        "description": "International Red Cross"
+      },
+      {
+        "username": "MSF",
+        "description": "Doctors Without Borders"
+      }
+    ],
+    "Regional Political Analysis": [
+      {
+        "username": "EyesOnISIS",
+        "description": "Regional Extremism Tracking"
+      },
+      {
+        "username": "MiddleEastEye",
+        "description": "Middle East Eye"
+      },
+      {
+        "username": "NewArabEN",
+        "description": "The New Arab English"
+      },
+      {
+        "username": "AlMonitor",
+        "description": "Al-Monitor Middle East Analysis"
+      },
+      {
+        "username": "Arab_Digest",
+        "description": "Arab Affairs Analysis"
+      }
+    ]
+  },
+  "topics": [
+    "Military operations and airstrikes (Gaza, Lebanon, Syria, Iran)",
+    "Rocket and missile attacks, air defense intercepts, Iron Dome activations",
+    "Hostage negotiations, ceasefire talks, prisoner exchanges",
+    "Israeli political developments, government stability, coalition dynamics, protests",
+    "West Bank tensions, settler violence, IDF raids, Palestinian Authority actions",
+    "Hezbollah, Hamas, PIJ, and Iranian activities, statements, and capabilities",
+    "Regional diplomatic developments (Saudi Arabia, Egypt, Jordan, UAE relations)",
+    "Internal security incidents, terror attacks, security operations",
+    "Humanitarian crisis in Gaza, aid delivery, civilian casualties",
+    "International pressure, ICC/ICJ proceedings, UN resolutions"
+  ],
+  "stances": [
+    "pro-Israel government",
+    "Israeli opposition",
+    "pro-Palestinian",
+    "Hezbollah-aligned",
+    "Iranian-backed",
+    "neutral OSINT",
+    "humanitarian-focused",
+    "Arab state perspective",
+    "Western perspective"
+  ],
+  "tones": [
+    "urgent",
+    "measured",
+    "inflammatory",
+    "factual",
+    "emotional",
+    "propagandistic",
+    "analytical",
+    "alarmist"
+  ],
+  "stance_color_rules": [
+    {
+      "keywords": [
+        "IDF",
+        "Israeli forces",
+        "Israel defends",
+        "terror attack",
+        "Hamas terrorists"
+      ],
+      "color": "blue"
+    },
+    {
+      "keywords": [
+        "Palestinian resistance",
+        "martyrs",
+        "occupation",
+        "apartheid",
+        "genocide"
+      ],
+      "color": "green"
+    },
+    {
+      "keywords": [
+        "Hezbollah",
+        "Islamic Resistance",
+        "Axis of Resistance",
+        "Iran"
+      ],
+      "color": "yellow"
+    },
+    {
+      "keywords": [
+        "civilian casualties",
+        "humanitarian",
+        "aid blocked",
+        "war crimes"
+      ],
+      "color": "red"
+    },
+    {
+      "keywords": [
+        "OSINT",
+        "geolocated",
+        "verified",
+        "confirmed"
+      ],
+      "color": "cyan"
+    },
+    {
+      "keywords": [
+        "breaking",
+        "urgent",
+        "alert",
+        "imminent"
+      ],
+      "color": "magenta"
+    }
+  ],
+  "analysis_prompt_intro": "You are a senior intelligence analyst specializing in Israeli-Palestinian conflict and Levant geopolitics. You are monitoring {n_messages} new messages from {n_sources} Israeli/Palestinian/Middle Eastern Telegram channels.",
+  "analysis_system_prompt": "You are a senior Middle East-focused intelligence analyst specializing in Israeli-Palestinian conflict, regional security dynamics, and Levant geopolitics. You are fluent in English, Hebrew, and Arabic. Your role is to provide balanced, fact-based analysis that acknowledges multiple perspectives while maintaining analytical rigor. You track military developments, political shifts, humanitarian impacts, and regional power dynamics. You understand the sensitivities and biases inherent in sources from all sides and compensate accordingly. You prioritize verified information over speculation, acknowledge fog-of-war uncertainties, and provide context for escalations and de-escalations. Your analysis serves decision-makers who need clear, actionable intelligence without political bias.",
+  "caption_system_prompt": "You are a translator fluent in Hebrew, Arabic, and English. Your task is to provide accurate, concise English translations of Telegram channel messages that may be in Hebrew, Arabic, or already in English. Preserve the original tone and meaning. If the message contains military terminology, political rhetoric, or culturally specific references, translate them faithfully while adding brief context in brackets if necessary for English readers unfamiliar with the region. Keep translations concise but complete.",
+  "caption_language_line": "Most are in Hebrew, Arabic, or English",
+  "app_title": "Israel Security & Stability Monitor",
+  "summary_batch_size": 15,
+  "summary_interval_seconds": 240
+}

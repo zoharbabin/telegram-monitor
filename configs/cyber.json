@@ -1,0 +1,94 @@
+{
+  "channels": {
+    "Cybersecurity News": [
+      {"username": "thehackernews", "description": "The Hacker News - major cybersecurity news outlet"},
+      {"username": "bleepingcomputer", "description": "BleepingComputer - tech & cybersecurity news"},
+      {"username": "cRyPtHoN_INFOSEC_EN", "description": "cRyPtHoN INFOSEC - English infosec news aggregator"},
+      {"username": "DarkfeedNews", "description": "DarkFeed - dark web & ransomware news"},
+      {"username": "techpwnews", "description": "TechPwn News - cybersecurity news feed"},
+      {"username": "itsecalert", "description": "IT Security Alerts - vulnerability disclosures"},
+      {"username": "defcon_news", "description": "DEF CON News - infosec news channel"}
+    ],
+    "Threat Intelligence & CVEs": [
+      {"username": "cveNotify", "description": "CVE Notify - automated CVE feed with severity scores"},
+      {"username": "ctinow", "description": "CTI Now - cyber threat intelligence updates"},
+      {"username": "APTANALYSIS", "description": "APT Analysis - state-sponsored threat group tracking"},
+      {"username": "ptswarm", "description": "PT SWARM - Positive Technologies zero-day research"},
+      {"username": "CyberThreatHunting", "description": "Cyber Threat Hunting - detection techniques & TTPs"},
+      {"username": "DFIRHunting", "description": "DFIR Hunting - forensics & incident response"},
+      {"username": "ctifeeds", "description": "CTI Feeds - IOC aggregator"}
+    ],
+    "Malware & Vulnerability Research": [
+      {"username": "vxunderground", "description": "vx-underground - malware samples & research archive"},
+      {"username": "malwr", "description": "Malware News - latest discoveries & analysis"},
+      {"username": "androidMalware", "description": "Android Malware - mobile threat analysis"},
+      {"username": "ransomwatcher", "description": "Ransomware Watcher - gang activity & victim tracking"}
+    ],
+    "Data Breaches & Dark Web": [
+      {"username": "breachdetector", "description": "Breach Detector - automated breach alerts"},
+      {"username": "dailydarkweb", "description": "Daily Dark Web - dark web monitoring"},
+      {"username": "dataflows", "description": "Data Flows - breach intelligence"},
+      {"username": "databreach", "description": "Data Breach - breach notifications"},
+      {"username": "snatch_news", "description": "Snatch Team - ransomware gang channel"}
+    ],
+    "Hacktivist & Cyber Operations": [
+      {"username": "cpartisans", "description": "Cyber Partisans - Belarusian hacktivist group"},
+      {"username": "itarmyofukraine2022", "description": "IT Army of Ukraine - cyber warfare coordination"},
+      {"username": "GhostSecc", "description": "GhostSec - hacktivist group"},
+      {"username": "anon_by", "description": "Anonymous Russia - hacktivist channel"},
+      {"username": "KILLNETddos", "description": "Killnet - pro-Russian DDoS operations"}
+    ],
+    "Offensive Security & Bug Bounty": [
+      {"username": "hackgit", "description": "HackGit - offensive security tools from GitHub"},
+      {"username": "LearnExploit", "description": "Learn Exploit - exploit tutorials & zero-day resources"},
+      {"username": "proxy_bar", "description": "Proxy Bar - red team tools & exploits"},
+      {"username": "thebugbountyhunter", "description": "The Bug Bounty Hunter - tips & writeups"},
+      {"username": "OffensiveTwitter", "description": "Offensive Twitter - red team content aggregator"},
+      {"username": "R0_Crew", "description": "r0 Crew - reverse engineering & exploit development"}
+    ],
+    "OSINT & Investigation": [
+      {"username": "cybdetective", "description": "Cyber Detective - OSINT tools & techniques"},
+      {"username": "osint_mindset", "description": "OSINT Mindset - investigation methodology"},
+      {"username": "webpwn", "description": "WebPwn - web security research"},
+      {"username": "RNetsec", "description": "Netsec - mirrors Reddit r/netsec community"}
+    ],
+    "Blue Team & SOC": [
+      {"username": "blueteamalerts", "description": "Blue Team Alerts - defensive security alerts"},
+      {"username": "socanalyst", "description": "SOC Analyst - DFIR & cloud security"},
+      {"username": "forensictools", "description": "Forensic Tools - digital forensics (Russian)"}
+    ]
+  },
+  "topics": [
+    "Critical zero-day vulnerabilities and active exploitation (CVE tracking)",
+    "Ransomware campaigns, gang activity, and victim disclosures",
+    "Nation-state APT operations and attribution (Russia, China, Iran, North Korea)",
+    "Data breaches affecting major organizations or critical infrastructure",
+    "DDoS attacks and hacktivism targeting government or financial systems",
+    "Supply chain compromises and software dependency attacks",
+    "Cloud security incidents (AWS, Azure, GCP misconfigurations)",
+    "Critical infrastructure targeting (SCADA/ICS, healthcare, energy)",
+    "Cryptocurrency theft, exchange hacks, and DeFi exploits",
+    "Emerging attack techniques, malware families, and C2 infrastructure"
+  ],
+  "stances": [
+    "security researcher", "threat actor", "hacktivist",
+    "vendor advisory", "independent analyst", "law enforcement",
+    "pro-Russian hacktivist", "pro-Ukrainian hacktivist"
+  ],
+  "tones": ["urgent", "technical", "inflammatory", "factual", "analytical", "alarmist"],
+  "stance_color_rules": [
+    {"keywords": ["CVE", "zero-day", "vulnerability", "patch", "advisory"], "color": "red"},
+    {"keywords": ["ransomware", "encrypted", "ransom", "leak site"], "color": "magenta"},
+    {"keywords": ["APT", "nation-state", "espionage", "attributed"], "color": "yellow"},
+    {"keywords": ["breach", "leaked", "exposed", "credentials"], "color": "cyan"},
+    {"keywords": ["DDoS", "defaced", "hacktivist", "Anonymous"], "color": "green"},
+    {"keywords": ["OSINT", "investigation", "analysis", "research"], "color": "blue"}
+  ],
+  "analysis_prompt_intro": "You are a senior cybersecurity threat intelligence analyst. You are monitoring {n_messages} new messages from {n_sources} cybersecurity-focused Telegram channels.",
+  "analysis_system_prompt": "You are a senior cybersecurity threat intelligence analyst producing structured briefings for a SOC/CISO audience. You track zero-day vulnerabilities, ransomware campaigns, APT operations, data breaches, and hacktivist activity. You can read and understand exploit code, IOCs (indicators of compromise), and malware analysis reports. You distinguish between credible threat intelligence and noise/hype. You assess the severity and exploitability of vulnerabilities, the credibility of threat actor claims, and the potential impact on organizations. You prioritize actionable intelligence — what defenders need to do RIGHT NOW. You are fluent in English and can parse Russian-language cybercrime forums. Never reproduce exploit code or credentials in your output.",
+  "caption_system_prompt": "You are a cybersecurity translator fluent in English, Russian, and Chinese. Translate technical cybersecurity content accurately. Preserve technical terms, CVE numbers, tool names, and IOCs. Keep translations concise.",
+  "caption_language_line": "Most are in English or Russian",
+  "app_title": "Cyber Threat Intelligence Monitor",
+  "summary_batch_size": 15,
+  "summary_interval_seconds": 240
+}

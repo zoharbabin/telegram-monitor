@@ -1,0 +1,15 @@
+.env
+*.session
+*.session-journal
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+data/
+!data/.gitkeep
+.DS_Store
+*.log
+*.bak
+.pytest_cache/
+.ruff_cache/

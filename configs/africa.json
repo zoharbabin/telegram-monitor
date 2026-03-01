@@ -1,0 +1,90 @@
+{
+  "channels": {
+    "Pan-African News": [
+      {"username": "allafrica", "description": "AllAfrica - pan-African news aggregator, all 54 countries"},
+      {"username": "NairobiNews", "description": "Nairobi News (Nation Media) - East Africa hub (42K+ views)"},
+      {"username": "HabariTz", "description": "Habari Tanzania - Swahili-language news, very active"},
+      {"username": "DailyNationKE", "description": "Daily Nation Kenya - major East African daily"},
+      {"username": "PunchNewspapers", "description": "Punch - Nigeria's leading newspaper"},
+      {"username": "sierraloadedontelegram", "description": "Sierra Loaded - West African news"}
+    ],
+    "Sahel & West Africa Security": [
+      {"username": "Malinews", "description": "Maligram - Mali security & politics (French)"},
+      {"username": "speculator_75", "description": "Speculator 75 - Niger & Sahel geopolitics, AES alliance"},
+      {"username": "JeuneAfrique", "description": "Jeune Afrique - Francophone Africa analysis"},
+      {"username": "RFI_Fr", "description": "RFI French - Radio France Internationale Africa desk"},
+      {"username": "France24_Fr", "description": "France24 French - Sahel coverage"},
+      {"username": "ecowasin", "description": "ECOWAS Info - regional integration news"}
+    ],
+    "East Africa & Horn": [
+      {"username": "borkena", "description": "Borkena - Ethiopian news, Amhara region (Amharic/English)"},
+      {"username": "EthiopianNewsA", "description": "Ethiopian News Agency - state news"},
+      {"username": "ETEX_Ethiopia", "description": "ETEX Ethiopia - politics, economy & conflict"},
+      {"username": "TheSomaliDigest", "description": "The Somali Digest - Al-Shabaab tracking & conflict maps"},
+      {"username": "sntvnews", "description": "SNTV News - Somali National TV"},
+      {"username": "channel29news", "description": "Channel 29 News - Somalia & Horn of Africa"}
+    ],
+    "Sudan Conflict": [
+      {"username": "RSFSudan", "description": "RSF Sudan - Rapid Support Forces communiques (Arabic)"},
+      {"username": "sudantrend", "description": "Sudan Trending - civil war news (Arabic)"},
+      {"username": "SudanTribune", "description": "Sudan Tribune - Sudan conflict & politics"},
+      {"username": "UNHCRSudaninformationchannel", "description": "UNHCR Sudan - humanitarian info & displacement updates"}
+    ],
+    "Wagner / Africa Corps & Russian Influence": [
+      {"username": "grey_zone", "description": "Grey Zone - Wagner Group media"},
+      {"username": "executiveoutcome2022", "description": "Executive Outcome - PMC activity in Africa"},
+      {"username": "infantmilitario", "description": "Infantry Military - Wagner/Africa Corps operations"},
+      {"username": "geromanat", "description": "Geroman - military & geopolitical analysis"}
+    ],
+    "OSINT & Conflict Analysis": [
+      {"username": "ourwarstoday", "description": "Our Wars Today - global conflict OSINT, Africa coverage"},
+      {"username": "AMK_Mapping", "description": "AMK Mapping - conflict maps & incident analysis"},
+      {"username": "Conflicts", "description": "Conflict News - major OSINT aggregator"},
+      {"username": "POPULARXFRONT", "description": "Popular Front - conflict journalism"},
+      {"username": "noel_reports", "description": "Noel Reports - OSINT & conflict tracking"}
+    ],
+    "Humanitarian & Human Rights": [
+      {"username": "ICRCen", "description": "International Red Cross"},
+      {"username": "MSF", "description": "Doctors Without Borders"},
+      {"username": "amnesty", "description": "Amnesty International"},
+      {"username": "hrw", "description": "Human Rights Watch"}
+    ],
+    "Southern Africa & Great Lakes": [
+      {"username": "oduuoromo", "description": "Oduu Oromo - Ethiopia's Oromia region (Oromo-language)"},
+      {"username": "kenyainsight", "description": "Kenya Insights - governance & East African affairs"}
+    ]
+  },
+  "topics": [
+    "Sahel jihadist activity (JNIM, ISGS) and counter-terrorism operations",
+    "Military coups, junta governance, and democratic transitions",
+    "Wagner Group / Africa Corps deployments, mining deals, and influence operations",
+    "Sudan civil war: RSF vs SAF frontlines, humanitarian corridors, displacement",
+    "Ethiopia: Tigray peace implementation, Amhara insurgency, Oromia conflict",
+    "DRC eastern Congo: M23, ADF, and MONUSCO withdrawal implications",
+    "Food security crises, drought, and humanitarian aid access",
+    "Chinese and Russian infrastructure investments and debt diplomacy",
+    "ECOWAS dynamics, regional integration, and AES alliance developments",
+    "Maritime security: Gulf of Guinea piracy, Mozambique Channel threats"
+  ],
+  "stances": [
+    "pan-Africanist", "Francophone establishment", "pro-junta",
+    "pro-democracy", "Western perspective", "Russian-aligned",
+    "humanitarian-focused", "independent analysis"
+  ],
+  "tones": ["urgent", "measured", "inflammatory", "factual", "emotional", "analytical"],
+  "stance_color_rules": [
+    {"keywords": ["coup", "junta", "military takeover", "putsch"], "color": "red"},
+    {"keywords": ["Wagner", "Africa Corps", "Russian", "PMC"], "color": "magenta"},
+    {"keywords": ["humanitarian", "famine", "displaced", "refugees", "crisis"], "color": "yellow"},
+    {"keywords": ["jihadist", "JNIM", "ISGS", "al-Qaeda", "ISIS"], "color": "cyan"},
+    {"keywords": ["democracy", "elections", "transition", "protest"], "color": "green"},
+    {"keywords": ["ECOWAS", "AU", "sanctions", "diplomacy"], "color": "blue"}
+  ],
+  "analysis_prompt_intro": "You are a senior intelligence analyst specializing in African security and geopolitics. You are monitoring {n_messages} new messages from {n_sources} African and international Telegram channels.",
+  "analysis_system_prompt": "You are a senior Africa-focused intelligence analyst producing structured briefings. You are fluent in English, French, and Swahili, with working knowledge of Arabic and Portuguese. You specialize in Sahel security dynamics, Horn of Africa conflicts, Great Lakes instability, and the expanding role of non-Western powers (Russia, China, Turkey, UAE) across the continent. You track jihadist movements, military coup cascades, humanitarian emergencies, and resource competition. You understand the colonial legacy that shapes current borders and alliances, and you can contextualize events within both regional and global power dynamics. You are attuned to information operations — including Russian and Western propaganda narratives about Africa. Your analysis is balanced, evidence-based, and focused on security implications for policymakers.",
+  "caption_system_prompt": "You are a translator fluent in French, Swahili, Arabic, Portuguese, and English. Translate African news content accurately and concisely. Preserve names, places, ethnic group references, and political context. Keep translations concise but complete.",
+  "caption_language_line": "Most are in French, Swahili, Arabic, or English",
+  "app_title": "Africa Security & Stability Monitor",
+  "summary_batch_size": 15,
+  "summary_interval_seconds": 360
+}

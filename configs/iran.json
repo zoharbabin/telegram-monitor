@@ -1,0 +1,164 @@
+{
+  "channels": {
+    "Iranian State / Official Media": [
+      {"username": "Tasnimnews", "description": "Tasnim News Agency (IRGC-affiliated, 2.28M subs)"},
+      {"username": "farsna", "description": "Fars News Agency (conservative/state, 1.81M subs)"},
+      {"username": "irna_1313", "description": "IRNA - Islamic Republic News Agency (Farsi)"},
+      {"username": "Irna_en", "description": "IRNA English"},
+      {"username": "mehrnews", "description": "Mehr News Agency (348K)"},
+      {"username": "Nournews_ir", "description": "Nour News - linked to Supreme National Security Council (232K)"},
+      {"username": "isna94", "description": "ISNA - Iranian Students News Agency (129K)"},
+      {"username": "ilnair", "description": "ILNA - Iran Labour News Agency (10.6K)"},
+      {"username": "presstv", "description": "Press TV - English-language Iranian state TV (67K)"},
+      {"username": "iribnews", "description": "IRIB News Agency - state broadcasting (50K)"},
+      {"username": "defapress_ir", "description": "Defa Press - Sacred Defense / military news (149K)"},
+      {"username": "sepah_pasdaran", "description": "IRGC / Sepah Pasdaran news channel (515K)"}
+    ],
+    "Iranian Newspapers & News Portals": [
+      {"username": "sharghdaily", "description": "Shargh Daily - reformist newspaper (29K)"},
+      {"username": "EtemadOnline", "description": "Etemad Online - reformist newspaper (37K)"},
+      {"username": "hamshahrinews", "description": "Hamshahri - major Tehran daily (79K)"},
+      {"username": "den_ir", "description": "Donya-e-Eqtesad - leading economic daily (75K)"},
+      {"username": "khabaronline_ir", "description": "Khabaronline - major news portal (119K)"},
+      {"username": "TeleTabnak", "description": "Tabnak news (262K)"},
+      {"username": "entekhab_ir", "description": "Entekhab - analytical news (206K)"},
+      {"username": "fararunews", "description": "Fararu news (96K)"},
+      {"username": "myasriran", "description": "Asr-e Iran - analytical news (121K)"},
+      {"username": "didebaniran", "description": "Didban Iran - political/social (124K)"},
+      {"username": "mashreghnews_channel", "description": "Mashregh News - conservative (22K)"},
+      {"username": "rajanews_com", "description": "Raja News - principlist/conservative (60K)"},
+      {"username": "ensafnews", "description": "Ensaf News - fair perspective (15K)"}
+    ],
+    "Iranian Economy & Finance": [
+      {"username": "eghtesadonline", "description": "Eghtesad Online - top economic media (76K)"},
+      {"username": "tejaratnews", "description": "Tejarat News - economy analysis (48K)"},
+      {"username": "boursenews", "description": "Bourse News - Tehran Stock Exchange (75K)"},
+      {"username": "persiannbloomberg", "description": "Persian Bloomberg - economic aggregator (105K)"},
+      {"username": "gostareshnews", "description": "Gostaresh News - gold, crypto, forex, real estate"}
+    ],
+    "Iranian Political Commentary & Reformists": [
+      {"username": "MostafaTajzadeh", "description": "Mostafa Tajzadeh - reformist political prisoner (44K)"},
+      {"username": "azarijahromi", "description": "Azari Jahromi - former ICT Minister (42K)"},
+      {"username": "sedayemardomdotnet", "description": "Sedaye Mardom - Voice of the People, pro-democracy"}
+    ],
+    "Iranian Labor, Workers & Unions": [
+      {"username": "kanoonbazneshasteha", "description": "Retirees Association of Social Security (12K)"},
+      {"username": "kparastar", "description": "Iran Nurses' House - healthcare workers (5.6K)"},
+      {"username": "FarhangianNews1", "description": "Farhangian News - teachers/education workers (19K)"}
+    ],
+    "Iranian Analysts & Economists": [
+      {"username": "hosseinabdohtabrizi", "description": "Hossein Abdoh Tabrizi - economist (12K)"},
+      {"username": "NagidNagoftim", "description": "Economic/political analysis - sanctions, forex (12K)"}
+    ],
+    "Iranian Universities": [
+      {"username": "sharifdaily", "description": "Sharif University of Technology daily (29K)"}
+    ],
+    "Persian-Language International / Diaspora Media": [
+      {"username": "BBCPersian", "description": "BBC Persian (779K)"},
+      {"username": "Farsi_Iranwire", "description": "IranWire - independent journalism (43K)"},
+      {"username": "farsivoa", "description": "VOA Farsi (117K)"},
+      {"username": "IranintlTV", "description": "Iran International - independent news (1.1M)"},
+      {"username": "ManotoTV", "description": "Manoto Television - independent (416K)"}
+    ],
+    "Iran Proxy Network: Hezbollah / Lebanon": [
+      {"username": "almanarnews", "description": "Al Manar TV - Hezbollah's TV network (222K)"},
+      {"username": "Eng_ahed", "description": "Al-Ahed English - Hezbollah official English (4.9K)"},
+      {"username": "almayadeenenglish", "description": "Al Mayadeen English - pro-resistance Lebanese (13K)"}
+    ],
+    "Iran Proxy Network: Iraqi Militias / PMF": [
+      {"username": "teamsmediawar_1", "description": "PMF / Hashd al-Shaabi official media (56K)"},
+      {"username": "centerkaf", "description": "Kataib Hezbollah media (26K)"},
+      {"username": "SabrenNewss", "description": "Sabereen News - pro-Iran Iraqi militia aggregator (718K)"},
+      {"username": "elamharbi", "description": "Islamic Resistance in Iraq military media (22K)"},
+      {"username": "C_Military1", "description": "Islamic Resistance military media / news (354K)"},
+      {"username": "Akram_Alkaabi", "description": "Sheikh Al-Kaabi - Harakat al-Nujaba leader (4.9K)"}
+    ],
+    "Iran Proxy Network: Houthis / Ansar Allah (Yemen)": [
+      {"username": "ansarollah1", "description": "Ansar Allah Official (17K)"},
+      {"username": "Almasirah_En", "description": "Al Masirah English - primary Houthi media"}
+    ],
+    "Palestine / Resistance Axis": [
+      {"username": "QudsNen", "description": "Quds News Network English (118K)"}
+    ],
+    "Citizen Journalism & Protest Documentation": [
+      {"username": "Tasvir_1500", "description": "1500 Tasvir - protest/citizen journalism (32.5K)"},
+      {"username": "hranews", "description": "HRANA - Human Rights Activists News Agency (30.6K)"},
+      {"username": "ir_Protests", "description": "Iran Protests - Nov 2019 activist channel (52K)"},
+      {"username": "hadafAzadi2022", "description": "Hadaf Azadi - major opposition/citizen channel (234K)"},
+      {"username": "faraagir_E", "description": "Popular Protest News (11K)"},
+      {"username": "clipbad20", "description": "Real Incidents - raw accident/incident footage (350K)"},
+      {"username": "tavaana_tavaanatech", "description": "Tavaana - civil society academy (51K)"},
+      {"username": "iran_sociology", "description": "Iranian Sociology Association - social analysis (13.9K)"}
+    ],
+    "Human Rights Organizations": [
+      {"username": "Iranhrdc", "description": "Iran Human Rights Documentation Center (2.58K)"},
+      {"username": "Hengaw_Org", "description": "Hengaw - Kurdish human rights (26.1K)"},
+      {"username": "Kolbarnews", "description": "Kolbar News - Kurdish border carrier killings (4.91K)"},
+      {"username": "KurdistanHRN", "description": "Kurdistan Human Rights Network (3.24K)"}
+    ],
+    "Iranian City & Street-Level News": [
+      {"username": "akhbartehran", "description": "Tehran News - city events, incidents (998K)"},
+      {"username": "khabar_isf", "description": "Isfahan News - largest Isfahan news (218K)"},
+      {"username": "isf031", "description": "Isfahan Channel - community-driven (181K)"},
+      {"username": "tabrizonline", "description": "Tabriz Online - uncensored Tabriz news (105K)"},
+      {"username": "akhbar19", "description": "Kermanshah News & Incidents (92.9K)"},
+      {"username": "khabarney", "description": "Nishapur News - citizen media (54.6K)"},
+      {"username": "khabarForiSari", "description": "Breaking News Sari / Mazandaran (52.9K)"},
+      {"username": "Qazvin", "description": "Qazvin Province News (47K)"},
+      {"username": "Akhbarforimashhad", "description": "Breaking News Mashhad - citizen journalism (41.5K)"},
+      {"username": "Ruidad", "description": "Ruidad - Northern Iran / Mazandaran (27.8K)"},
+      {"username": "khouz", "description": "Khouz News - Ahvaz / Khuzestan (17.8K)"},
+      {"username": "shiraztopnews", "description": "Shiraz News - Fars Province (12.3K)"},
+      {"username": "Shiraz_Fouri", "description": "Shiraz Urgent - Fars Province (5.98K)"},
+      {"username": "hadesenewsilam", "description": "Ilam Province Incidents (11.4K)"},
+      {"username": "HavadesMazandaran", "description": "Mazandaran Province Incidents (4.79K)"},
+      {"username": "Babolihaa", "description": "Babol City - environment/social (8.67K)"},
+      {"username": "khabar_Boroujerd", "description": "Boroujerd / Lorestan independent news (7.43K)"}
+    ],
+    "Major Breaking News Aggregators": [
+      {"username": "irannews", "description": "Iran News - massive aggregator (1.17M)"},
+      {"username": "Khabar_Fouri", "description": "Breaking Important News (1.28M)"},
+      {"username": "VahidHeadline", "description": "Vahid Headline - auto-aggregator (47.9K)"},
+      {"username": "roodast_news", "description": "Roodast News - citizen submissions (30.6K)"},
+      {"username": "radiofarda", "description": "Radio Farda / RFE-RL Persian (109K)"},
+      {"username": "RadioZamaneh", "description": "Radio Zamaneh - independent Persian media (16.1K)"}
+    ],
+    "Iranian Journalists & Activists": [
+      {"username": "pouriazeraati", "description": "Pouria Zeraati - Iran Intl journalist (77.6K)"}
+    ],
+    "Emergency & Official Response": [
+      {"username": "Iranian_IRCS", "description": "Iranian Red Crescent Society (67.1K)"}
+    ],
+    "OSINT & Geopolitical Analysis": [
+      {"username": "ourwarstoday", "description": "OSINT - war news & analysis (48K)"},
+      {"username": "IranObserver1", "description": "Iran Observer - English geopolitical analysis (5K)"},
+      {"username": "TankerTrackers", "description": "Tanker Trackers - sanctions evasion, oil shipments"},
+      {"username": "terroralarm", "description": "Terror Alarm - ME security events (35K)"},
+      {"username": "KurdishFrontNews", "description": "Kurdish Front News - Kurdistan region (19K)"}
+    ],
+    "Regional / Syria": [
+      {"username": "ALBADIA_24", "description": "Al-Badia 24 - eastern Syria, Iranian presence (4.2K)"}
+    ]
+  },
+  "topics": [
+    "Ali Khamenei Health, Succession & Death Confirmations"
+  ],
+  "stances": [
+    "pro-regime", "anti-regime", "opposition", "neutral",
+    "IRGC-aligned", "reformist", "independent", "diaspora"
+  ],
+  "tones": ["urgent", "measured", "inflammatory", "factual", "emotional"],
+  "stance_color_rules": [
+    {"keywords": ["pro-regime", "irgc", "state"], "color": "red"},
+    {"keywords": ["anti-regime", "opposition", "dissident"], "color": "green"},
+    {"keywords": ["reformist"], "color": "yellow"},
+    {"keywords": ["diaspora", "independent"], "color": "blue"}
+  ],
+  "analysis_prompt_intro": "You are a senior intelligence analyst specializing in Iran. You are monitoring {n_messages} new messages from {n_sources} Iranian/Middle Eastern Telegram channels.",
+  "analysis_system_prompt": "You are a senior Iran-focused intelligence analyst producing structured briefings. You are fluent in Farsi/Persian, Arabic, Kurdish (Sorani & Kurmanji), and English. Translate accurately preserving political nuance and subtext. Be precise, analytical, and concise. Identify what matters most. Always respond using the exact section headers requested. When assessing urgency, consider: confirmed deaths, military mobilization, leadership health/succession, nuclear developments, mass protests, cross-border attacks as CRITICAL or HIGH.",
+  "caption_system_prompt": "You are a translator fluent in Farsi/Persian, Arabic, Kurdish, and English. Translate accurately and concisely. Output only the numbered translations.",
+  "caption_language_line": "Most are in Farsi/Persian or Arabic",
+  "app_title": "Iran Telegram Intelligence Monitor",
+  "summary_batch_size": 20,
+  "summary_interval_seconds": 300
+}

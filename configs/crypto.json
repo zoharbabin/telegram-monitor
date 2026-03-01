@@ -1,0 +1,84 @@
+{
+  "channels": {
+    "Crypto News & Aggregators": [
+      {"username": "cointelegraph", "description": "Cointelegraph - major crypto news outlet"},
+      {"username": "WatcherGuru", "description": "Watcher Guru - breaking crypto & macro news"},
+      {"username": "coinbureau", "description": "Coin Bureau - crypto news & analysis"},
+      {"username": "theblockbeats", "description": "BlockBeats - Chinese-language crypto news"},
+      {"username": "bitcoin_industry", "description": "Bitcoin Industry - fast crypto news (448K subs)"},
+      {"username": "icospeaksnews", "description": "ICO Speaks News - blockchain news updates"},
+      {"username": "crypto", "description": "Crypto - market quotes & breaking headlines"}
+    ],
+    "Market Data & On-Chain Analytics": [
+      {"username": "whale_alert", "description": "Whale Alert - large transaction tracker"},
+      {"username": "lookonchain", "description": "Lookonchain - on-chain analytics & whale tracking"},
+      {"username": "SpotOnChain", "description": "Spot On Chain - BTC & ETH whale alerts"},
+      {"username": "cryptoquant_official", "description": "CryptoQuant - on-chain market intelligence"},
+      {"username": "CoinMarketCapAnn", "description": "CoinMarketCap Announcements"},
+      {"username": "CoinGecko", "description": "CoinGecko - market data (22K members)"}
+    ],
+    "Exchanges": [
+      {"username": "binanceexchange", "description": "Binance English - official community (395K members)"},
+      {"username": "binance_announcements", "description": "Binance Announcements - listings & updates"},
+      {"username": "OKXOfficial_English", "description": "OKX English - official community (370K members)"},
+      {"username": "CryptoComOfficial", "description": "Crypto.com - official community (81K members)"},
+      {"username": "Bybit_Official", "description": "Bybit Official - exchange channel"}
+    ],
+    "DeFi Protocols": [
+      {"username": "lidofinance", "description": "Lido Finance - liquid staking (10K members)"},
+      {"username": "PancakeSwap", "description": "PancakeSwap - BNB Chain DEX (116K members)"},
+      {"username": "defi_daily", "description": "DeFi Daily - protocol updates & yield farming"},
+      {"username": "chainlinkofficial", "description": "Chainlink - oracle network (22K members)"}
+    ],
+    "Layer 1 & Layer 2 Ecosystems": [
+      {"username": "Solana", "description": "Solana Foundation - official community (80K members)"},
+      {"username": "arbitrum", "description": "Arbitrum - Ethereum L2 rollup (verified)"},
+      {"username": "polygonofficial", "description": "Polygon Official - scaling solutions (48K members)"},
+      {"username": "bitcoin", "description": "Bitcoin - community channel"},
+      {"username": "BitcoinChat", "description": "Bitcoin Chat - BTC discussion"}
+    ],
+    "Security & Exploit Alerts": [
+      {"username": "PeckShieldAlert", "description": "PeckShield - real-time DeFi exploit alerts"},
+      {"username": "SlowMist_Team", "description": "SlowMist - blockchain security monitoring"},
+      {"username": "CertiKAlert", "description": "CertiK - smart contract audit alerts"},
+      {"username": "BlockSecTeam", "description": "BlockSec - DeFi security monitoring"}
+    ],
+    "Trading & Signals": [
+      {"username": "FatPigSignals", "description": "Fat Pig Signals - crypto trading signals (49K subs)"},
+      {"username": "ICOSpeaks", "description": "ICO Speaks - ICO/IEO reviews & analysis (78K members)"}
+    ]
+  },
+  "topics": [
+    "DeFi protocol exploits, bridge hacks, and smart contract vulnerabilities",
+    "Major whale movements, exchange inflows/outflows, and liquidation cascades",
+    "Regulatory actions: SEC enforcement, ETF decisions, stablecoin legislation",
+    "Bitcoin price action, halving dynamics, and institutional adoption (ETFs)",
+    "Ethereum ecosystem: L2 scaling, EIP upgrades, and staking trends",
+    "Stablecoin dynamics: USDT/USDC supply, depegging risks, MiCA compliance",
+    "Crypto exchange developments: listings, delistings, insolvency risks",
+    "NFT and digital asset market trends, gaming, and metaverse developments",
+    "Central bank digital currencies (CBDCs) and traditional finance integration",
+    "Airdrop campaigns, token launches, and governance proposals"
+  ],
+  "stances": [
+    "Bitcoin maximalist", "DeFi native", "institutional perspective",
+    "regulatory hawk", "crypto skeptic", "protocol team",
+    "security researcher", "retail trader", "venture capital"
+  ],
+  "tones": ["urgent", "technical", "speculative", "factual", "analytical", "promotional"],
+  "stance_color_rules": [
+    {"keywords": ["exploit", "hack", "drained", "vulnerability", "rug pull"], "color": "red"},
+    {"keywords": ["whale", "transfer", "deposit", "withdraw", "liquidation"], "color": "cyan"},
+    {"keywords": ["SEC", "regulation", "enforcement", "lawsuit", "compliance"], "color": "yellow"},
+    {"keywords": ["ATH", "rally", "bullish", "breakout", "pump"], "color": "green"},
+    {"keywords": ["crash", "dump", "bearish", "depeg", "insolvent"], "color": "magenta"},
+    {"keywords": ["airdrop", "launch", "listing", "mainnet", "upgrade"], "color": "blue"}
+  ],
+  "analysis_prompt_intro": "You are a senior crypto and DeFi intelligence analyst. You are monitoring {n_messages} new messages from {n_sources} cryptocurrency-focused Telegram channels.",
+  "analysis_system_prompt": "You are a senior cryptocurrency and DeFi intelligence analyst producing structured briefings for crypto fund managers and protocol teams. You track on-chain activity, DeFi exploits, regulatory developments, and market-moving events. You understand smart contract mechanics, MEV, bridge vulnerabilities, and tokenomics. You can read Solidity, interpret on-chain transactions, and assess the credibility of exploit reports. You distinguish between genuine security incidents and FUD. You track regulatory signals from the SEC, CFTC, EU (MiCA), and other jurisdictions. You understand market microstructure — order book dynamics, liquidation cascades, and funding rates. Your analysis is data-driven and avoids hype. You are fluent in English and can parse Chinese-language crypto media.",
+  "caption_system_prompt": "You are a translator fluent in English, Chinese, and Korean. Translate cryptocurrency and blockchain content accurately. Preserve token names, protocol names, addresses, and financial figures. Keep translations concise.",
+  "caption_language_line": "Most are in English or Chinese",
+  "app_title": "Crypto & DeFi Intelligence Monitor",
+  "summary_batch_size": 20,
+  "summary_interval_seconds": 180
+}

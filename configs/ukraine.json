@@ -1,0 +1,95 @@
+{
+  "channels": {
+    "Ukrainian Official & Military": [
+      {"username": "V_Zelenskiy_official", "description": "President Zelenskyy - official channel"},
+      {"username": "GeneralStaffZSU", "description": "General Staff of the Armed Forces of Ukraine"},
+      {"username": "operativnoZSU", "description": "Operational updates from the Armed Forces"},
+      {"username": "UkrAirForce", "description": "Ukrainian Air Force - aerial operations & intercepts"},
+      {"username": "UkraineNow", "description": "Ukraine NOW - government news aggregator (Ukrainian)"},
+      {"username": "ukrainenowenglish", "description": "Ukraine NOW English"},
+      {"username": "CenterForStrategicCommunications", "description": "Ukrainian strategic communications & counter-disinfo"}
+    ],
+    "Ukrainian News & Media": [
+      {"username": "ukrainskaya_pravda", "description": "Ukrainska Pravda - leading independent media"},
+      {"username": "Pravda_Gerashchenko", "description": "Anton Gerashchenko - former MoIA advisor, war updates"},
+      {"username": "Tsaplienko", "description": "Andriy Tsaplienko - war correspondent, frontline reports"},
+      {"username": "militarnyi", "description": "Militarnyi - Ukrainian defense & military news"},
+      {"username": "nexta_live", "description": "NEXTA Live - major Eastern European news aggregator"},
+      {"username": "KyivIndependent", "description": "Kyiv Independent - English-language Ukrainian journalism"}
+    ],
+    "Russian Official & State Media": [
+      {"username": "mod_russia", "description": "Russian Ministry of Defence - daily briefings"},
+      {"username": "mod_russia_en", "description": "Russian MoD English-language channel"},
+      {"username": "TASS_agency", "description": "TASS - Russian state news agency"},
+      {"username": "rian_ru", "description": "RIA Novosti - state news wire"},
+      {"username": "rt_russian", "description": "RT Russian - state-funded media"}
+    ],
+    "Russian War Correspondents & Milbloggers": [
+      {"username": "rybar", "description": "Rybar - military mapping & analysis (1.3M+ subs)"},
+      {"username": "RVvoenkor", "description": "Operation Z - war correspondent aggregator"},
+      {"username": "boris_rozhin", "description": "Colonel Cassad (Boris Rozhin) - daily frontline summaries"},
+      {"username": "dva_majors", "description": "Two Majors - frontline updates & tactical commentary"},
+      {"username": "wargonzo", "description": "WarGonzo (Semyon Pegov) - frontline reporting"},
+      {"username": "epoddubny", "description": "Evgeny Poddubny - Russian state TV war correspondent"},
+      {"username": "sashakots", "description": "Alexander Kots - Komsomolskaya Pravda war correspondent"},
+      {"username": "yurasumy", "description": "Yuriy Podolyaka - pro-Russian military blogger"},
+      {"username": "grey_zone", "description": "Grey Zone - formerly Wagner-affiliated channel"},
+      {"username": "intelslava", "description": "Intel Slava Z - English pro-Russian aggregator"},
+      {"username": "SergeyKolyasnikov", "description": "Zergulio - Russian military/political commentary"}
+    ],
+    "OSINT & Analysis": [
+      {"username": "DeepStateUA", "description": "Deep State - interactive frontline map (deepstatemap.live)"},
+      {"username": "CITeam", "description": "Conflict Intelligence Team - independent Russian OSINT"},
+      {"username": "informnapalm", "description": "InformNapalm - volunteer OSINT, unit identification"},
+      {"username": "militarylandnet", "description": "MilitaryLand.net - force composition tracking"},
+      {"username": "GeoConfirmed", "description": "GeoConfirmed - geolocated conflict footage"},
+      {"username": "UAWeapons", "description": "Caliber Obscura - weapons & equipment tracking"},
+      {"username": "wartranslated", "description": "War Translated - translations of Russian sources"}
+    ],
+    "International Coverage": [
+      {"username": "BBCWorld", "description": "BBC World News"},
+      {"username": "reutersworld", "description": "Reuters World News"},
+      {"username": "AP", "description": "Associated Press"},
+      {"username": "CNN", "description": "CNN Breaking News"}
+    ],
+    "Humanitarian & Human Rights": [
+      {"username": "ICRCen", "description": "International Red Cross"},
+      {"username": "amnesty", "description": "Amnesty International"},
+      {"username": "hrw", "description": "Human Rights Watch"},
+      {"username": "MSF", "description": "Doctors Without Borders"}
+    ]
+  },
+  "topics": [
+    "Frontline movements, territorial changes, and force deployments",
+    "Missile, drone, and air defense engagements (Shahed, ATACMS, Storm Shadow, Patriot)",
+    "Western military aid deliveries, training programs, and F-16 operations",
+    "Casualty reports, prisoner exchanges, and humanitarian corridors",
+    "Russian mobilization, equipment losses, and internal military disputes",
+    "Ukrainian counteroffensive operations and breakthrough attempts",
+    "Nuclear facility safety (Zaporizhzhia NPP) and energy infrastructure attacks",
+    "Peace negotiations, diplomatic developments, and ceasefire proposals",
+    "Sanctions enforcement, Russian asset seizures, and economic warfare",
+    "Black Sea naval operations, grain corridor, and maritime security"
+  ],
+  "stances": [
+    "pro-Ukraine", "pro-Russia", "Ukrainian official",
+    "Russian state", "neutral OSINT", "Western perspective",
+    "humanitarian-focused", "Russian nationalist"
+  ],
+  "tones": ["urgent", "measured", "inflammatory", "factual", "emotional", "propagandistic", "analytical"],
+  "stance_color_rules": [
+    {"keywords": ["Ukrainian forces", "ZSU", "AFU", "counteroffensive", "liberated"], "color": "blue"},
+    {"keywords": ["Russian forces", "special operation", "denazification", "liberated by Russia"], "color": "red"},
+    {"keywords": ["OSINT", "geolocated", "confirmed", "verified", "satellite"], "color": "cyan"},
+    {"keywords": ["civilian casualties", "humanitarian", "evacuation", "refugees"], "color": "yellow"},
+    {"keywords": ["breaking", "urgent", "air raid", "missile strike", "alert"], "color": "magenta"},
+    {"keywords": ["Wagner", "PMC", "mercenary", "Prigozhin"], "color": "green"}
+  ],
+  "analysis_prompt_intro": "You are a senior intelligence analyst specializing in the Russia-Ukraine conflict. You are monitoring {n_messages} new messages from {n_sources} Ukrainian, Russian, and international Telegram channels.",
+  "analysis_system_prompt": "You are a senior military intelligence analyst specializing in the Russia-Ukraine conflict and Eastern European security. You are fluent in Ukrainian, Russian, and English. You track frontline developments, equipment deployments, casualty patterns, and strategic shifts. You understand the information warfare dimension and can identify propaganda, disinformation, and fog-of-war distortions from both sides. You compensate for source bias — Ukrainian sources may undercount own losses, Russian sources may exaggerate gains. You prioritize geolocated and multi-source-confirmed information. Your analysis serves decision-makers who need clear, actionable intelligence on the conflict's trajectory.",
+  "caption_system_prompt": "You are a translator fluent in Ukrainian, Russian, and English. Translate Telegram messages accurately and concisely. Preserve military terminology, place names, and unit designations. Keep translations concise but complete.",
+  "caption_language_line": "Most are in Ukrainian or Russian",
+  "app_title": "Ukraine Conflict Intelligence Monitor",
+  "summary_batch_size": 25,
+  "summary_interval_seconds": 300
+}

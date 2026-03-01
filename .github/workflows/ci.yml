@@ -1,0 +1,94 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install ruff
+      - run: ruff check telegram_monitor/ tests/
+
+  test:
+    name: Test (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install .[dev]
+      - run: pytest tests/ -v
+        env:
+          TELEGRAM_MONITOR_CONFIG: tests/fixtures/test_config.json
+
+  validate-configs:
+    name: Validate Configs
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          python -c "
+          import json, sys
+          from pathlib import Path
+          required = [
+              'channels', 'topics', 'stances', 'tones', 'stance_color_rules',
+              'analysis_prompt_intro', 'analysis_system_prompt',
+              'caption_system_prompt', 'caption_language_line',
+              'app_title', 'summary_batch_size', 'summary_interval_seconds',
+          ]
+          errors = []
+          for f in sorted(Path('configs').glob('*.json')):
+              try:
+                  cfg = json.loads(f.read_text())
+                  missing = [k for k in required if k not in cfg]
+                  if missing:
+                      errors.append(f'{f.name}: missing keys {missing}')
+                  channels = [ch['username'] for v in cfg['channels'].values() for ch in v]
+                  if not channels:
+                      errors.append(f'{f.name}: no channels defined')
+                  dupes = [u for u in channels if channels.count(u) > 1]
+                  if dupes:
+                      errors.append(f'{f.name}: duplicate channels {set(dupes)}')
+                  print(f'  {f.name}: OK ({len(channels)} channels)')
+              except Exception as e:
+                  errors.append(f'{f.name}: {e}')
+          if errors:
+              for e in errors:
+                  print(f'ERROR: {e}', file=sys.stderr)
+              sys.exit(1)
+          print('All configs valid.')
+          "
+
+  package:
+    name: Package Build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install build
+      - run: python -m build
+      - run: pip install dist/*.whl
+      - run: |
+          TELEGRAM_MONITOR_CONFIG=tests/fixtures/test_config.json \
+          python -c "from telegram_monitor import __version__; print(f'v{__version__}')"
