@@ -8,6 +8,9 @@ Real-time Telegram channel monitoring with AI-powered intelligence briefings.
 
 Streams messages from configured Telegram channels, translates non-English content, and produces structured intelligence briefings using Claude — all in a multi-pane terminal dashboard.
 
+<img width="2384" height="1375" alt="image" src="https://github.com/user-attachments/assets/1e3d431e-f897-4644-b6dd-8e4625f06880" />
+
+
 ## Features
 
 - **Real-time monitoring** — Live feed from 99+ Telegram channels via Telethon (MTProto user client)
